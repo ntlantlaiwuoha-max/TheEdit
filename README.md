@@ -1,2 +1,2 @@
-# TheEdit
-Html.index
+Ntlantla.github.io
+index.html
